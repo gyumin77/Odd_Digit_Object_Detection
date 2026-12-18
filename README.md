@@ -2,7 +2,6 @@
 
 **Feature Engineering과 NumPy 기반 Two-Layer Neural Network를 활용한 이미지 내 유일 홀수 객체 탐지**
 
-2026년 머신러닝실습1 중간 프로젝트 | Python · NumPy · Computer Vision
 
 <p align="center">
   <img src="assets/success_cases.png" alt="실제 홀수 객체 탐지 성공 사례" width="720">
